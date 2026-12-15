@@ -1,0 +1,22 @@
+# patters3dogs
+
+> Essays, projects and interactive experiments on complex systems, natural computing, markets, virtual worlds, edge computing and jazz guitar.
+
+## Writing
+
+- [Inspiration](https://patters3dogs.github.io/blog/inspiration/): Sources that shape how I think about systems and complexity.
+- [Working with LaTeX Equations](https://patters3dogs.github.io/blog/latex-equations/): How to include beautiful mathematical notation in posts using KaTeX.
+- [On Design](https://patters3dogs.github.io/blog/on-design/): Notes on systems, interfaces, and calm complexity.
+- [Welcome](https://patters3dogs.github.io/blog/welcome/): An introduction to this personal blog.
+- [First notes](https://patters3dogs.github.io/blog/first-notes/): Some early thoughts.
+
+## Lab
+
+- [Coupled oscillators](https://patters3dogs.github.io/lab/coupled-oscillators/): Needles that follow their neighbours, and the waves and spirals that result.
+- [Logistic map](https://patters3dogs.github.io/lab/logistic-map/): One line of arithmetic that goes from steady to periodic to chaotic.
+- [Lorenz attractor](https://patters3dogs.github.io/lab/lorenz-attractor/): Two nearly identical starting points, and how quickly they stop agreeing.
+
+## Optional
+
+- [About](https://patters3dogs.github.io/about/): About patters3dogs: background, work and how to get in touch.
+- [RSS feed](https://patters3dogs.github.io/rss.xml): New posts.
